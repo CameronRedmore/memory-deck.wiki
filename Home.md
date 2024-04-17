@@ -31,6 +31,8 @@ yarn run build
 scp dist/index.js deck@DECK_LOCAL_IP:/home/deck/homebrew/plugins/memory-deck/dist/index.js
 scp main.py deck@DECK_LOCAL_IP:/home/deck/homebrew/plugins/memory-deck/main.py
 ```
+(Thank you @Vortelf for providing some of these instructions - https://github.com/CameronRedmore/memory-deck/issues/50)
+
 If you used the .vscode tasks, there's potential that the `libscanmem.so.1.0.0` file (and folder) were destroyed. Simply restore the bin/ folder as well as the `libscanmem.so.1.0.0` file, and restart your Steam Deck.
 
 
