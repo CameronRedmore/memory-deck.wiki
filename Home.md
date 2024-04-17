@@ -18,6 +18,8 @@ Please see the main GitHub page. Cam did a great job documenting this plugin - i
   * This plugin has not been tested on every game released for the Steam Deck. The maintainers of this plugin do not have infinite time to spend on this opensource project. If you want to troubleshoot why it doesn't work for game xyz and contribute to this project, please do!
 * It would be cool if feature xyz was implemented.
   * Search the issues (open and closed) - if one matches your desires, add a comment and join the conversation! Chances are, if it makes sense, we'll tag your issue as an enhancement and it might get added.
+* How do I run this plugin manually or see more than the default 10 results?
+  * You can either update the code manually on the SteamDeck itself or run the plugin manually through SSH. See https://github.com/CameronRedmore/memory-deck/wiki/Run-memory%E2%80%90deck-manually
 * How do I build a version of this plugin that is not available on the decky store?
   * Personally, I use the .vscode tasks that are included with the project. Essentially, you need to do the following after manually backuping up the `~/homebrew/plugins/memory-deck/bin/libscanmem.so.1.0.0` file.
 ```
